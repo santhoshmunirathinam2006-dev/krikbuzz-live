@@ -13,6 +13,7 @@ const OUTCOMES = [
   { runs: 4, extras: 0, wicket: false, isLegal: true },
   { runs: 6, extras: 0, wicket: false, isLegal: true },
   { runs: 0, extras: 1, extraType: 'wide', wicket: false, isLegal: false },
+  { runs: 1, extras: 1, extraType: 'noball', wicket: false, isLegal: false },
   { runs: 0, extras: 0, wicket: true, wicketType: 'caught', isLegal: true },
 ];
 
